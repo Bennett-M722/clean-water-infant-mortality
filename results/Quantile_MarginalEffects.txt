@@ -1,0 +1,33 @@
+		(1)	(2)	(3)	(4)
+VARIABLES	LABELS	OLS Baseline	25th Percentile	Median (50th)	75th Percentile
+					
+wtr	Access to at least basic drinking water services (%)	0.036***	0.050***	0.040***	0.030***
+		(0.004)	(0.007)	(0.004)	(0.006)
+lnGDPcap	Log(GDP per capita)	0.268***	0.474***	0.276***	0.137*
+		(0.062)	(0.097)	(0.064)	(0.082)
+wtrlnGDP	Water access x Log(GDP per capita)	-0.006***	-0.009***	-0.006***	-0.004***
+		(0.001)	(0.001)	(0.001)	(0.001)
+electacc	Access to electricity(%)	-0.001	-0.006*	0.001	0.010***
+		(0.002)	(0.003)	(0.002)	(0.003)
+wtrelect	Water access x Electricity access	0.000*	0.000***	0.000	-0.000***
+		(0.000)	(0.000)	(0.000)	(0.000)
+CO2	Total CO2 emissions (megatons)	-0.000	-0.000	-0.000	-0.000
+		(0.000)	(0.000)	(0.000)	(0.000)
+lnfmlamr	Log(Mortality rate, adult, female (per 1,000))	1.417***	1.619***	1.425***	1.146***
+		(0.041)	(0.064)	(0.043)	(0.054)
+lnmlamr	Log( Mortality rate, adult, male (per 1,000))	-0.769***	-0.995***	-0.788***	-0.485***
+		(0.042)	(0.066)	(0.044)	(0.056)
+chex	Current Health Expenditure (% of GDP)	-0.031***	-0.014***	-0.017***	-0.029***
+		(0.003)	(0.005)	(0.003)	(0.004)
+exthlth	External Health Expenditure (Current US dollars)	0.000	-0.000	-0.000	0.000
+		(0.000)	(0.000)	(0.000)	(0.000)
+Constant	Constant	-0.890**	-2.086***	-1.008**	-0.470
+		(0.378)	(0.592)	(0.394)	(0.503)
+					
+Observations		2,251	2,251	2,251	2,251
+R-squared		0.886			
+Marginal Effect of Water		-0.0131	-0.0167	-0.0148	-0.0144
+Marginal Effect SE		0.00148	0.00232	0.00155	0.00198
+Standard errors in parentheses					
+*** p<0.01, ** p<0.05, * p<0.1					
+Marginal effects evaluated at the sample means of log(GDP per capita) and electricity access.					

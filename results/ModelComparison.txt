@@ -1,0 +1,32 @@
+		(1)	(2)
+VARIABLES	LABELS	Base Model	With Interactions
+			
+wtr	Access to at least basic drinking water services (%)	-0.004***	0.036***
+		(0.001)	(0.004)
+lnGDPcap	Log(GDP per capita)	-0.289***	0.268***
+		(0.010)	(0.062)
+wtrlnGDP	Water access x Log(GDP per capita)		-0.006***
+			(0.001)
+electacc	Access to electricity(%)	0.005***	-0.001
+		(0.001)	(0.002)
+wtrelect	Water access x Electricity access		0.000*
+			(0.000)
+chex	Current Health Expenditure (% of GDP)	-0.040***	-0.031***
+		(0.003)	(0.003)
+lnfmlamr	Log(Mortality rate, adult, female (per 1,000))	1.458***	1.417***
+		(0.040)	(0.041)
+lnmlamr	Log( Mortality rate, adult, male (per 1,000))	-0.725***	-0.769***
+		(0.042)	(0.042)
+CO2	Total CO2 emissions (megatons)	0.000	-0.000
+		(0.000)	(0.000)
+exthlth	External Health Expenditure (Current US dollars)	0.000	0.000
+		(0.000)	(0.000)
+Constant	Constant	2.340***	-0.890**
+		(0.178)	(0.378)
+			
+Observations		2,251	2,251
+R-squared		0.881	0.886
+Standard errors in parentheses			
+*** p<0.01, ** p<0.05, * p<0.1			
+Standard errors in parentheses.			
+*** p<0.01, ** p<0.05, * p<0.1			
